@@ -152,7 +152,7 @@
     <rect x="40" y="258.2" width="1120" height="2" fill="url(#flL)"/>
   </g>
   <clipPath id="hl0"><rect class="type" style="animation-delay:2.90s;animation-duration:1.19s;animation-timing-function:steps(54)" x="373.2" y="350" width="455.6" height="22"/></clipPath>
-<text clip-path="url(#hl0)" x="373.2" y="366" textLength="453.6" lengthAdjust="spacing" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#f4f2ed" fill-opacity="0.82">For now, I am learning but I do build games and stuff!</text>
+<text clip-path="url(#hl0)" x="373.2" y="366" textLength="453.6" lengthAdjust="spacing" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#f4f2ed" fill-opacity="0.82">Still learning but I do build games and stuff!</text>
   <g class="caretWait" style="animation-duration:4.14s"><rect class="blink" style="animation-delay:4.14s" x="830.8" y="353" width="8" height="16" fill="#ff8a1f"/></g>
   </g>
   <g class="retIn"><g class="beep"><g class="ret" fill="none" stroke="#ff8a1f" stroke-width="2.5" stroke-linecap="square"><g class="ck" style="animation-name:k0"><path d="M226 218.3V192.3H252"/><text class="hunt" opacity="0" x="226" y="182.3" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#ece9e2" stroke="none">AF-C · HUNTING</text>
