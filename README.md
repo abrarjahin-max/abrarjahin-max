@@ -1,11 +1,11 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
-  <img alt="Abrar Jahin: For now, I am learning but I do build games and stuff. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “Curious and eager to learn new things”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
+  <img alt="Abrar Jahin: Still learning but I do build games and stuff. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “Curious and eager to learn new things”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
 </picture>
 </p>
 
-<p align="center"><b>Abrar Jahin</b> · Still learning but I do build games and stuff!</p>
+<!-- <p align="center"><b>Abrar Jahin</b> · Still learning but I do build games and stuff!</p> -->
 
 
 **In focus.** Currently, I am a student of UIU in CSE department. I try to learn new things alongside my studies and try to make things or experiment with what I have learnt 
