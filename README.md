@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-<p align="center"><b>Abrar Jahin</b> · For now, I am learning but I do build games and stuff!</p>
+<p align="center"><b>Abrar Jahin</b> · Still learning but I do build games and stuff!</p>
 
 
 **In focus.** Currently, I am a student of UIU in CSE department. I try to learn new things alongside my studies and try to make things or experiment with what I have learnt 
